@@ -1061,3 +1061,13 @@ ts,symbol,price,my_score,my_action,alt_score,alt_signal,both_long
 2026-12-08 10:43,ADAUSDT,0.12924,-30,wait,-25,wait,0
 2026-12-08 10:43,AVAXUSDT,5.779,-58,wait,-11,wait,0
 2026-12-08 10:43,LINKUSDT,7.457,-43,wait,-28,wait,0
+2026-12-08 22:06,BTCUSDT,47349.8,-43,wait,-17,wait,0
+2026-12-08 22:06,ETHUSDT,1432.48,-43,wait,-40,short,0
+2026-12-08 22:06,ZECUSDT,764.1,-42,wait,-24,wait,0
+2026-12-08 22:06,SOLUSDT,59.81,-58,wait,-42,short,0
+2026-12-08 22:06,BNBUSDT,448,-43,wait,-23,wait,0
+2026-12-08 22:06,XRPUSDT,0.791,-43,wait,-35,short,0
+2026-12-08 22:06,DOGEUSDT,0.04865,-58,wait,-45,short,0
+2026-12-08 22:06,ADAUSDT,0.1286,-30,wait,-53,short,0
+2026-12-08 22:06,AVAXUSDT,5.698,-58,wait,-31,wait,0
+2026-12-08 22:06,LINKUSDT,7.318,-45,wait,-56,short,0
