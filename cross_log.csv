@@ -1861,3 +1861,13 @@ ts,symbol,price,my_score,my_action,alt_score,alt_signal,both_long
 2027-01-01 15:43,ADAUSDT,0.1301,-22,wait,3,wait,0
 2027-01-01 15:43,AVAXUSDT,5.645,-30,wait,-9,wait,0
 2027-01-01 15:43,LINKUSDT,7.511,-42,wait,-33,wait,0
+2027-01-01 21:50,BTCUSDT,47621.6,-42,wait,-9,wait,0
+2027-01-01 21:50,ETHUSDT,1565.19,-34,wait,9,wait,0
+2027-01-01 21:50,ZECUSDT,,,,17,wait,0
+2027-01-01 21:50,SOLUSDT,59.14,-42,wait,-3,wait,0
+2027-01-01 21:50,BNBUSDT,,,,-9,wait,0
+2027-01-01 21:50,XRPUSDT,,,,-38,short,0
+2027-01-01 21:50,DOGEUSDT,0.04421,-32,wait,-44,short,0
+2027-01-01 21:50,ADAUSDT,,,,-20,wait,0
+2027-01-01 21:50,AVAXUSDT,5.496,-42,wait,-29,wait,0
+2027-01-01 21:50,LINKUSDT,7.295,-42,wait,-38,short,0
